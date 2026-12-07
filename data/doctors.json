@@ -23,7 +23,7 @@
     "lon": 13.1833278,
     "displayName": "67, Marwitzer Straße, Hakenfelde, Spandau, Berlin, 13589, Deutschland"
   },
-  "updatedAt": "2026-11-16T11:35:38.558Z",
+  "updatedAt": "2026-12-07T13:40:34.910Z",
   "stats": {
     "osm": 308,
     "additionalWithinRadius": 197,
@@ -9515,35 +9515,6 @@
       ]
     },
     {
-      "id": "node-12029672150",
-      "osmType": "node",
-      "osmId": 12029672150,
-      "name": "Dr. Malte Zorn",
-      "type": "Arztpraxis",
-      "specialties": [
-        "Augenheilkunde"
-      ],
-      "lat": 52.5875651,
-      "lon": 13.2861254,
-      "distanceKm": 7.637,
-      "address": "Berliner Straße 91, 13507 Berlin",
-      "openingHours": null,
-      "phone": null,
-      "website": null,
-      "email": null,
-      "wheelchair": null,
-      "rating": null,
-      "ratingCount": null,
-      "dataSource": "OpenStreetMap",
-      "sourceUrl": "https://www.openstreetmap.org/node/12029672150",
-      "sources": [
-        {
-          "name": "OpenStreetMap",
-          "url": "https://www.openstreetmap.org/node/12029672150"
-        }
-      ]
-    },
-    {
       "id": "node-14232732831",
       "osmType": "node",
       "osmId": 14232732831,
@@ -12204,6 +12175,33 @@
         {
           "name": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/5730290890"
+        }
+      ]
+    },
+    {
+      "id": "node-14434747501",
+      "osmType": "node",
+      "osmId": 14434747501,
+      "name": "Orthopädische Gemeinschaftspraxis",
+      "type": "Arztpraxis",
+      "specialties": [],
+      "lat": 52.509491,
+      "lon": 13.2986732,
+      "distanceKm": 9.551,
+      "address": "Windscheidstraße 38A, 10627",
+      "openingHours": null,
+      "phone": "+49303137926",
+      "website": "http://orthopaede-charlottenburg.de/kontakt.html",
+      "email": "praxis@orthopaede-charlottenburg.de",
+      "wheelchair": null,
+      "rating": null,
+      "ratingCount": null,
+      "dataSource": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14434747501",
+      "sources": [
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/14434747501"
         }
       ]
     },
