@@ -23,11 +23,11 @@
     "lon": 13.1833278,
     "displayName": "67, Marwitzer Straße, Hakenfelde, Spandau, Berlin, 13589, Deutschland"
   },
-  "updatedAt": "2026-12-07T13:40:34.910Z",
+  "updatedAt": "2026-12-28T11:42:03.274Z",
   "stats": {
-    "osm": 308,
+    "osm": 315,
     "additionalWithinRadius": 197,
-    "combined": 479,
+    "combined": 486,
     "duplicatesRemoved": 24
   },
   "doctors": [
@@ -10325,13 +10325,13 @@
       "specialties": [
         "Zahnmedizin"
       ],
-      "lat": 52.5183878,
-      "lon": 13.2899174,
-      "distanceKm": 8.509,
-      "address": null,
+      "lat": 52.5184002,
+      "lon": 13.289878,
+      "distanceKm": 8.506,
+      "address": "Klausenerplatz 20, 14059 Berlin",
       "openingHours": "Mo 13:00-19:00; Tu 09:00-13:00,15:00-18:00; We 09:00-13:00; Th 12:00-18:00; Fr 09:00-12:00",
       "phone": null,
-      "website": null,
+      "website": "https://www.bruenau.de/",
       "email": null,
       "wheelchair": null,
       "rating": null,
@@ -10346,20 +10346,49 @@
       ]
     },
     {
+      "id": "node-14520403902",
+      "osmType": "node",
+      "osmId": 14520403902,
+      "name": "Hausarztpraxis Lott",
+      "type": "Arztpraxis",
+      "specialties": [
+        "Allgemeinmedizin"
+      ],
+      "lat": 52.5182755,
+      "lon": 13.2898371,
+      "distanceKm": 8.511,
+      "address": "Klausenerplatz 19, 14059 Berlin",
+      "openingHours": "Mo,Tu,Th 08:00-12:30,14:30-18:00; We,Fr 08:00-12:30",
+      "phone": "+49 30 3215066",
+      "website": "https://drlott.de/",
+      "email": null,
+      "wheelchair": null,
+      "rating": null,
+      "ratingCount": null,
+      "dataSource": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14520403902",
+      "sources": [
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/14520403902"
+        }
+      ]
+    },
+    {
       "id": "node-1948871670",
       "osmType": "node",
       "osmId": 1948871670,
-      "name": "Dr. med. Beate Blank-Knaut;Wolf-Dieter Knaut",
+      "name": "Kinderarztpraxis am Klausenerplatz",
       "type": "Arztpraxis",
       "specialties": [
         "Kinder- und Jugendmedizin"
       ],
-      "lat": 52.5182056,
-      "lon": 13.2899845,
-      "distanceKm": 8.524,
+      "lat": 52.5182045,
+      "lon": 13.289973,
+      "distanceKm": 8.523,
       "address": "Klausenerplatz 19, 14059 Berlin",
-      "openingHours": "Mo,Tu,Th 09:00-12:00,15:00-18:00; We 08:30-12:00; Fr 09:00-13:00",
-      "phone": "+49 30 3255141",
+      "openingHours": "Mo,Tu,Th 09:00-12:00,15:00-18:00; We 09:00-12:00; Fr 09:00-13:00",
+      "phone": "+493046662639",
       "website": null,
       "email": null,
       "wheelchair": "no",
@@ -10456,6 +10485,36 @@
         {
           "name": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/13982918501"
+        }
+      ]
+    },
+    {
+      "id": "node-14519755715",
+      "osmType": "node",
+      "osmId": 14519755715,
+      "name": "Praxis am Schloss",
+      "type": "Arztpraxis",
+      "specialties": [
+        "Allgemeinmedizin",
+        "Innere Medizin"
+      ],
+      "lat": 52.5187145,
+      "lon": 13.2926994,
+      "distanceKm": 8.65,
+      "address": "Klausenerplatz 2, 14059 Berlin",
+      "openingHours": "Mo 08:00-12:00,16:00-18:00; Tu 08:00-16:00; We off; Th 08:00-16:00; Fr 08:00-12:00",
+      "phone": "+49 30 3216161",
+      "website": "https://praxis-am-schloss.de/",
+      "email": null,
+      "wheelchair": null,
+      "rating": null,
+      "ratingCount": null,
+      "dataSource": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14519755715",
+      "sources": [
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/14519755715"
         }
       ]
     },
@@ -10914,6 +10973,35 @@
         {
           "name": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/1252990393"
+        }
+      ]
+    },
+    {
+      "id": "node-14520664361",
+      "osmType": "node",
+      "osmId": 14520664361,
+      "name": "Zahnarztpraxis Honar & Bromand",
+      "type": "Zahnarztpraxis",
+      "specialties": [
+        "Zahnmedizin"
+      ],
+      "lat": 52.5160449,
+      "lon": 13.2937415,
+      "distanceKm": 8.867,
+      "address": "Nehringstraße 5, 14059 Berlin",
+      "openingHours": "Mo,We 08:00-12:00,15:00-19:00; Tu,Th 08:00-19:00; Fr 08:00-16:00",
+      "phone": null,
+      "website": "https://www.zahnaerzte-in-berlin-charlottenburg.de/",
+      "email": null,
+      "wheelchair": null,
+      "rating": null,
+      "ratingCount": null,
+      "dataSource": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14520664361",
+      "sources": [
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/14520664361"
         }
       ]
     },
@@ -12262,6 +12350,64 @@
       ]
     },
     {
+      "id": "node-14518354733",
+      "osmType": "node",
+      "osmId": 14518354733,
+      "name": "Dr. med A. Paraskevaidis",
+      "type": "Arztpraxis",
+      "specialties": [
+        "Orthopädie"
+      ],
+      "lat": 52.5645732,
+      "lon": 13.3251061,
+      "distanceKm": 9.603,
+      "address": null,
+      "openingHours": null,
+      "phone": "+49 30 4966071",
+      "website": null,
+      "email": null,
+      "wheelchair": null,
+      "rating": null,
+      "ratingCount": null,
+      "dataSource": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14518354733",
+      "sources": [
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/14518354733"
+        }
+      ]
+    },
+    {
+      "id": "node-14502268133",
+      "osmType": "node",
+      "osmId": 14502268133,
+      "name": "OSTEOMED Physiotherapie Team Dirk Schmidt",
+      "type": "Arztpraxis",
+      "specialties": [
+        "Physiatry"
+      ],
+      "lat": 52.4851797,
+      "lon": 13.2575154,
+      "distanceKm": 9.626,
+      "address": null,
+      "openingHours": "Mo-Th 08:00-20:00; Fr 08:00-17:00",
+      "phone": "+49 30 89735555",
+      "website": "https://www.osteomed-berlin.de",
+      "email": null,
+      "wheelchair": null,
+      "rating": null,
+      "ratingCount": null,
+      "dataSource": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14502268133",
+      "sources": [
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/14502268133"
+        }
+      ]
+    },
+    {
       "id": "node-9586774574",
       "osmType": "node",
       "osmId": 9586774574,
@@ -13187,6 +13333,64 @@
         {
           "name": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/10152011085"
+        }
+      ]
+    },
+    {
+      "id": "node-14518354729",
+      "osmType": "node",
+      "osmId": 14518354729,
+      "name": "Praxisgemeinschaft Zahnärzte am Kurt-Schumacher-Platz",
+      "type": "Zahnarztpraxis",
+      "specialties": [
+        "Stomatology"
+      ],
+      "lat": 52.5621963,
+      "lon": 13.32977,
+      "distanceKm": 9.905,
+      "address": "Kapweg 3",
+      "openingHours": "Mo-Th 08:00-20:00; Fr 08:00-18:00; Sa 09:00-12:00",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "wheelchair": "limited",
+      "rating": null,
+      "ratingCount": null,
+      "dataSource": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14518354729",
+      "sources": [
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/14518354729"
+        }
+      ]
+    },
+    {
+      "id": "node-14518354730",
+      "osmType": "node",
+      "osmId": 14518354730,
+      "name": "Mammographie Screening Programm Nerlin-01",
+      "type": "Arztpraxis",
+      "specialties": [
+        "Radiologie"
+      ],
+      "lat": 52.562208,
+      "lon": 13.3298111,
+      "distanceKm": 9.908,
+      "address": null,
+      "openingHours": null,
+      "phone": null,
+      "website": null,
+      "email": null,
+      "wheelchair": "limited",
+      "rating": null,
+      "ratingCount": null,
+      "dataSource": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/node/14518354730",
+      "sources": [
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/14518354730"
         }
       ]
     },
